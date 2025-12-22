@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas 5 - jQuery Chaining</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        #notifikasi {
+            width: 300px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            display: none; /* Awalnya disembunyikan */
+            margin: 20px auto;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <button id="btnShow">Tampilkan Notifikasi</button>
+    
+    <div id="notifikasi">
+        Halo! Ini adalah notifikasi chaining.
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            $("#btnShow").click(function() {
+                // Proses Chaining sesuai instruksi
+                $("#notifikasi")
+                    .css("background-color", "tomato") // 1. Ubah warna (CSS)
+                    .fadeIn(500)                      // 2. Fade In
+                    .slideDown(500)                   // 3. Slide Down
+                    .delay(3000)                      // 4. Setelah 3 detik
+                    .slideUp(500)                     // 5. Slide Up
+                    .fadeOut(500);                    // 6. Fade Out
+            });
+        });
+    </script>
+
+</body>
+</html>

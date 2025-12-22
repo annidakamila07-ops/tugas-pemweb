@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas 1 - Biodata Dinamis</title>
+    <style>
+        #kontainer-biodata { border: 1px solid #ccc; padding: 20px; width: 300px; text-align: center; }
+        img { width: 150px; border-radius: 50%; }
+        .tombol-grup { margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <div id="biodata-card">
+        <h2>Biodata Saya</h2>
+        <div id="kontainer-biodata">
+            <img id="foto" src="foto.jpeg" alt="Foto Profil">
+            <p>Nama: <span id="nama">Annida Kamilatunnuha Amalia</span></p>
+            <p>NIM: <span id="nim">0110125110</span></p>
+            <p>Prodi: <span id="prodi">Program Studi Sistem Informasi</span></p>
+        </div>
+    </div>
+
+    <div class="tombol-grup">
+        <button onclick="ubahNama()">Ubah Nama</button>
+        <button onclick="ubahProdi()">Ubah Program Studi</button>
+        <button onclick="gantiFoto()">Ganti Foto</button>
+        <button onclick="sembunyikanBiodata()">Sembunyikan Biodata</button>
+        <button onclick="tampilkanBiodata()">Tampilkan Biodata</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas 2 - To-Do List Sederhana</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        ul { margin-top: 20px; border-top: 1px solid #ddd; padding-top: 10px; }
+        li { margin-bottom: 5px; background: #f9f9f9; padding: 5px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+
+    <h2>Aplikasi To-Do List</h2>
+    
+    <input type="text" id="inputTugas" placeholder="Ketik tugas baru...">
+    
+    <button onclick="tambahTugas()">Tambah</button>
+    <button onclick="hapusTerakhir()">Hapus Terakhir</button>
+
+    <ul id="daftarTugas"></ul>
+
+    <script src="script2.js"></script>
+</body>
+</html>

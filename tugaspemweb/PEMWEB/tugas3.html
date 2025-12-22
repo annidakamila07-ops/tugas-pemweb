@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas 3 - FAQ jQuery</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; line-height: 1.6; }
+        .faq-item { margin-bottom: 15px; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        
+        /* Gaya dasar untuk pertanyaan */
+        .pertanyaan { 
+            font-weight: bold; 
+            cursor: pointer; 
+            padding: 10px; 
+            background: #f4f4f4; 
+            transition: 0.3s;
+        }
+
+        /* Jawaban disembunyikan secara default */
+        .jawaban { 
+            display: none; 
+            padding: 10px; 
+            color: #555; 
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Frequently Asked Questions (FAQ)</h2>
+
+    <div class="faq-item">
+        <div class="pertanyaan">Apa itu jQuery?</div>
+        <div class="jawaban">jQuery adalah library JavaScript yang dirancang untuk memudahkan manipulasi HTML DOM.</div>
+    </div>
+
+    <div class="faq-item">
+        <div class="pertanyaan">Bagaimana cara kerja .toggle()?</div>
+        <div class="jawaban">Fungsi ini secara otomatis menampilkan elemen yang tersembunyi, atau menyembunyikan elemen yang sedang tampil.</div>
+    </div>
+
+    <div class="faq-item">
+        <div class="pertanyaan">Apa fungsi .click()?</div>
+        <div class="jawaban">Digunakan untuk menjalankan kode tertentu ketika elemen target diklik oleh pengguna.</div>
+    </div>
+
+    <div class="faq-item">
+        <div class="pertanyaan">Apa bedanya .hover() dengan CSS :hover?</div>
+        <div class="jawaban">.hover() di jQuery memungkinkan kita menjalankan logika JavaScript yang lebih kompleks saat kursor masuk atau keluar.</div>
+    </div>
+
+    <div class="faq-item">
+        <div class="pertanyaan">Mengapa menggunakan jQuery sekarang?</div>
+        <div class="jawaban">Meskipun JS modern sudah canggih, jQuery masih banyak digunakan karena sintaksnya yang ringkas dan kompatibilitas yang baik.</div>
+    </div>
+
+    <script src="script3.js"></script>
+</body>
+</html>
